@@ -1,0 +1,38 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Chat history
+chat_history.jsonl
+
+# Vector database
+vector_store/
+*.index
+*.faiss
+
+# Downloaded documents
+documents/*.pdf
+documents/*.docx
+documents/*.txt
+
+# Generated files
+*.log
+*.tmp
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+Thumbs.db
+.DS_Store
