@@ -218,9 +218,3 @@ Functional terminal-based RAG prototype.
 
 
 
-\## Author
-
-
-
-B.Tech Artificial Intelligence and Data Science Student
-
